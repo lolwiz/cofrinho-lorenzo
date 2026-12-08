@@ -1,0 +1,10 @@
+{
+  "name": "Cofrinho do Lorenzo Rafael",
+  "short_name": "Cofrinho Lorenzo",
+  "description": "Controle de moedas e cédulas do Lorenzo Rafael",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf5ef",
+  "theme_color": "#075e39"
+}
