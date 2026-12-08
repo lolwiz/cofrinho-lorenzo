@@ -1,0 +1,22 @@
+COFRINHO LORENZO RAFAEL - VERDAO 1.2
+
+PUBLICACAO
+1. No GitHub, crie um repositorio PUBLICO chamado cofrinho-lorenzo.
+2. Envie index.html e robots.txt deste pacote para a raiz do repositorio.
+3. Settings > Pages > Build and deployment > Deploy from a branch > main / (root) > Save.
+4. Abra o endereco GitHub Pages exibido nessa tela.
+
+DADOS E SINCRONIZACAO
+5. Crie OUTRO repositorio, PRIVADO, chamado lorenzo-dados. Nao ative Pages nele.
+6. Em GitHub Settings > Developer settings > Personal access tokens > Fine-grained tokens, crie token restrito SOMENTE ao repositorio lorenzo-dados, com Contents: Read and write. Defina expiracao.
+7. No painel, digite a senha de acesso escolhida e depois preencha usuario GitHub, repositorio lorenzo-dados e token; clique Conectar.
+8. Repita em cada celular. Cada lancamento e salvo diretamente em cofrinho.json no repositorio privado. Clique Atualizar dados no outro celular para ver a mudanca.
+9. Nunca envie o token junto com o link do site. O token fica apenas em memoria na aba aberta e precisa ser informado novamente em uma nova sessao.
+10. Se houver dados antigos, exporte backup da versao anterior e restaure no modulo Backup.
+
+LIMITACOES IMPORTANTES
+- A senha de entrada no HTML e somente uma barreira visual, pois o codigo do GitHub Pages publico pode ser lido por qualquer pessoa. NAO e autenticacao segura.
+- noindex e robots.txt solicitam nao indexacao por mecanismos de busca, mas nao impedem acesso ao link ou garantem que nao apareca em buscas.
+- O repositorio privado e o token restrito protegem os dados. Nao coloque o token no codigo publico.
+- Para acesso realmente restrito a usuarios autorizados, sera necessario um servico de autenticacao ou GitHub Pages privado empresarial.
+- Atualizacao entre celulares e sob demanda pelo botao Atualizar dados, nao em tempo real.
